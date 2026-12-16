@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 230" width="1100" height="230" role="img" aria-label="Codex Smart Delegation">
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#10192e"/><stop offset="1" stop-color="#12363e"/></linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#9fe5da" opacity=".19"/></pattern>
+  </defs>
+  <rect width="1100" height="230" rx="20" fill="url(#bg)"/>
+  <rect x="630" width="460" height="230" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="bold">
+    <text x="54" y="78" font-size="26" letter-spacing="7" fill="#70efce">CODEX</text>
+    <text x="50" y="157" font-size="66" letter-spacing="-2" fill="#f0f7ff">Smart Delegation</text>
+  </g>
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path stroke="#74eacb" d="M705 115H990"/>
+    <path stroke="#95b7ff" d="M705 115C773 115 755 49 815 49H887C947 49 929 115 990 115"/>
+    <path stroke="#ffbd84" d="M705 115C773 115 755 181 815 181H887C947 181 929 115 990 115"/>
+    <rect x="656" y="85" width="60" height="60" rx="17" fill="#102433" stroke="#74eacb"/>
+    <path d="M672 105l10 10-10 10m16 0h11" stroke="#74eacb"/>
+    <circle cx="850" cy="49" r="11" fill="#132637" stroke="#95b7ff"/>
+    <circle cx="850" cy="115" r="11" fill="#132637" stroke="#74eacb"/>
+    <circle cx="850" cy="181" r="11" fill="#132637" stroke="#ffbd84"/>
+    <circle cx="1008" cy="115" r="27" stroke="#74eacb" fill="#74eacb"/>
+    <path d="M996 115l8 8 16-17" stroke="#10333d"/>
+  </g>
+</svg>
