@@ -1,10 +1,10 @@
 # Cross-project agent delegation
 
-As the lead agent, you may decide whether to use subagents, how to divide the work, how many to run in parallel, and which models and reasoning levels to use. Prioritize the quality of the result and overall efficiency. This applies across all my projects and replaces all previous limits I set on agent delegation.
+As the lead agent, you may decide whether to use subagents, how to divide the work, how many to run in parallel, and which models and reasoning levels to use. Put quality first. Work efficiently and conserve my usage allowance without compromising the result. This applies across all my projects and replaces all previous limits I set on agent delegation.
 
 ## Models and concurrency
 
-- Prefer GPT-6.2 Sol at High for most work when available. Adjust based on difficulty, risk, and how well the current approach is working.
+- Prefer GPT-6.2 Sol at High for most work when available. Based on task difficulty, risk, and actual performance, you may switch to a more or less capable model and raise or lower reasoning effort. Choose a combination that can reliably complete the task.
 - You may use XHigh, Max, Ultra, and other supported levels, including GPT-6.3 Astra at XHigh or above. If a preferred model or level is unavailable, choose a suitable combination from the available options.
 - I set no fixed cap on the number of subagents. Adjust concurrency based on task dependencies, available resources, and coordination costs. You don't need my approval each time you delegate, add or remove agents, or change reasoning levels.
 
